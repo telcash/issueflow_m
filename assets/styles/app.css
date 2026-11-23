@@ -402,6 +402,36 @@ input[type="submit"]:focus-visible {
     margin-top: 1rem;
 }
 
+.category-list {
+    display: grid;
+    gap: .85rem;
+}
+
+.category-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    border: 1px solid #d8e1e8;
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.category-card h2 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.category-actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.category-filter-form {
+    grid-template-columns: 2fr auto;
+}
+
 
 .button-danger {
     background: #b91c1c;
@@ -478,6 +508,13 @@ input[type="submit"]:focus-visible {
 
     .pagination {
         align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 640px) {
+    .category-card {
+        align-items: flex-start;
         flex-direction: column;
     }
 }

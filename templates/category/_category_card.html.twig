@@ -1,0 +1,17 @@
+<article class="category-card">
+    <div>
+        <h2>{{ category.name }}</h2>
+    </div>
+    {% if is_granted('ROLE_AGENT') %}
+        <div class="category-actions">
+            <a class="button button-outline" href="{{ path('app_category_edit', { id: category.id }) }}">Editar</a>
+            <button
+                type="button"
+                class="button button-danger-outline"
+                data-delete-category
+                data-delete-name="{{ category.name }}"
+                data-delete-url="{{ path('app_category_delete', { id: category.id }) }}"
+            >Eliminar</button>
+        </div>
+    {% endif %}
+</article>

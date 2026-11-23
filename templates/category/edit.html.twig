@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Editar {{ category.name }} · IssueFlow{% endblock %}
+
+{% block body %}
+    <p><a href="{{ path('app_category_index') }}">Volver a categorías</a></p>
+    <div class="page-header"><div><p class="eyebrow">Gestión de categorías</p><h1>Editar {{ category.name }}</h1></div></div>
+    <div class="form-card">
+        {{ form_start(form) }}
+            {{ form_errors(form) }}
+            {{ form_row(form.name) }}
+            {{ form_row(form.save) }}
+            {{ form_rest(form) }}
+        {{ form_end(form) }}
+    </div>
+{% endblock %}
